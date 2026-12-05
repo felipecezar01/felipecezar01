@@ -13,7 +13,7 @@ I believe a lot of what we used to take for granted about writing software no lo
 And to be clear: using Claude Code does **not** mean less knowledge, lower quality or more vulnerabilities. I'd say it's quite the opposite. Of course, like any tool, it can be used the right way or in a questionable way.
 
 <p align="center">
-  <img src="GIFs/claude-walk.gif" width="100%" alt="Pixel-art creature walking through an ASCII landscape"/>
+  <img src="GIFs/claude-walk.webp" width="100%" alt="Pixel-art Clawd hopping through an ASCII woodland"/>
 </p>
 
 ## Connect With Me
