@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=header" width="100%">
-
 ## About Me
 
 - Technologist degree in **Systems Analysis and Development**
@@ -11,5 +9,3 @@ I see **Claude Code** as a fundamental tool for developers today. Using it doesn
 <p align="center">
   <img src="GIFs/claude-walk.webp" width="100%" alt="Pixel-art Clawd hopping through an ASCII woodland"/>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer" width="100%">
